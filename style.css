@@ -1,0 +1,179 @@
+
+:root {
+    --bg-base: #f7f6f2;          
+    --bg-nav: #f7f6f2;
+    --text-primary: #2e312f;    
+    --text-muted: #5c615e;       
+    --border-color: #d6d5cf;     
+    --accent-color: #4b5952;     
+    --accent-light: #e4e3dd;    
+}
+
+body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, sans-serif;
+    transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+.header-serif {
+    font-family: 'Georgia', Cambria, Times, serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.brand-academic {
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    font-size: 1.25rem;
+    letter-spacing: 0.05em;
+    color: var(--text-primary) !important;
+}
+
+.text-paragraph {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+}
+
+.text-muted-accent {
+    color: var(--text-muted) !important;
+}
+
+.tracking-wide {
+    letter-spacing: 0.1em;
+}
+
+.bg-custom-nav {
+    background-color: var(--bg-nav) !important;
+}
+
+.nav-link-academic {
+    color: var(--text-muted) !important;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link-academic:hover,
+.nav-link-academic.active {
+    color: var(--text-primary) !important;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.btn-academic {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: 1px solid var(--accent-color);
+    border-radius: 0; 
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    transition: all 0.2s ease;
+}
+
+.btn-academic:hover {
+    background-color: var(--text-primary);
+    border-color: var(--text-primary);
+    color: #ffffff;
+}
+
+.btn-academic-outline {
+    background-color: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    font-size: 0.85rem;
+}
+
+.btn-academic-outline:hover {
+    color: var(--text-primary);
+    border-color: var(--text-primary);
+}
+
+.image-frame-muted {
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    background-color: var(--bg-base);
+}
+
+.image-grayscale {
+    filter: grayscale(40%) contrast(95%); 
+    opacity: 0.85;
+}
+
+.blockquote-academic {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.35rem;
+    color: var(--accent-color);
+}
+
+.border-end-custom { border-right: 1px solid var(--border-color); }
+.border-bottom-custom { border-bottom: 1px solid var(--border-color); }
+.border-bottom-custom-thin { border-bottom: 1px solid var(--border-color); }
+
+.text-num {
+    font-family: 'Georgia', serif;
+    font-size: 0.9rem;
+    color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .border-end-custom { border-right: none; }
+    .grid-academic .col-md-4:not(:last-child) {
+        border-bottom: 1px solid var(--border-color);
+    }
+}
+
+@media (min-width: 992px) {
+    .border-start-desktop {
+        border-start: 1px solid var(--border-color);
+    }
+}
+
+.input-academic {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 8px 0;
+    color: var(--text-primary);
+    outline: none;
+    transition: border-bottom 0.3s ease;
+}
+
+.input-academic:focus {
+    border-bottom: 1px solid var(--accent-color);
+}
+
+.label-academic {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.toast-academic {
+    background-color: var(--accent-light);
+    color: var(--accent-color);
+    padding: 12px 16px;
+    font-size: 0.9rem;
+    border-left: 3px solid var(--accent-color);
+}
+
+.footer-academic {
+    background-color: var(--bg-base);
+    color: var(--text-muted);
+}
+
+body.dark-theme {
+    --bg-base: #1e201f;          
+    --bg-nav: #1e201f;
+    --text-primary: #e1e3e1;     
+    --text-muted: #9da29f;       
+    --border-color: #383c39;     
+    --accent-color: #8fa397;     
+    --accent-light: #2c312e;
+}

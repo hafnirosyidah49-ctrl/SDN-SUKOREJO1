@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - SDN Sukorejo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light border-bottom py-3 sticky-top bg-custom-nav">
+        <div class="container">
+            <a class="navbar-brand brand-academic" href="index.html">SDN Sukorejo</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-4 py-2">
+                    <li class="nav-item"><a class="nav-link nav-link-academic" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-academic" href="profil.html">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-academic active" href="kontak.html">Kontak</a></li>
+                </ul>
+                <button id="tombol-mode" class="btn btn-academic-outline ms-lg-4">
+                    <i class="fa-regular fa-moon"></i> Mode Gelap
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-5 py-4">
+        <div class="row g-5">
+            <section class="col-lg-5">
+                <div class="pe-lg-4">
+                    <h2 class="header-serif mb-4">Korespondensi</h2>
+                    <p class="text-paragraph mb-5 text-muted-accent">Silakan hubungi sekretariat administrasi kami melalui saluran formal di bawah ini atau kunjungi ruang tata usaha kami secara langsung.</p>
+                    
+                    <div class="mb-4 pb-3 border-bottom-custom-thin">
+                        <span class="small tracking-wide text-uppercase text-muted d-block mb-1">Lokasi Kampus</span>
+                        <p class="text-paragraph font-medium text-muted-accent">Jl. Merapi 20, Sukorejo, Loceret, Kec. Loceret, Kab. Nganjuk, Jawa Timur.</p>
+                    </div>
+
+                    <div class="mb-4 pb-3 border-bottom-custom-thin">
+                        <span class="small tracking-wide text-uppercase text-muted d-block mb-1">Saluran Telepon</span>
+                        <p class="text-paragraph font-medium text-muted-accent">+62 857-0728-0207</p>
+                    </div>
+
+                    <div class="mb-4">
+                        <span class="small tracking-wide text-uppercase text-muted d-block mb-1">Surat Elektronik</span>
+                        <p class="text-paragraph font-medium text-muted-accent">sdnsukorejoloceret@gmail.com</p>
+                    </div>
+                </div>
+            </section>
+            <section class="col-lg-7 border-start-desktop ps-lg-5">
+                <div class="form-wrapper-academic">
+                    <h4 class="header-serif mb-4 text-muted-accent">Formulir Kontak Formal</h4>
+                    <div id="toast-sukses" class="toast-academic d-none mb-4">
+                        <i class="fa-solid fa-check me-2"></i> Data terkirim. Pihak administrasi akan merespons melalui email resmi.
+                    </div>
+                    <form id="form-kontak-minimal">
+                        <div class="mb-4">
+                            <label for="nama" class="label-academic">Nama Lengkap Anda</label>
+                            <input type="text" class="input-academic" id="nama" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="label-academic">Alamat Surel / Email</label>
+                            <input type="email" class="input-academic" id="email" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="subjek" class="label-academic">Perihal Kepentingan</label>
+                            <input type="text" class="input-academic" id="subjek" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="pesan" class="label-academic">Deskripsi Pesan</label>
+                            <textarea class="input-academic" id="pesan" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-academic w-100 py-2 mt-2">
+                            Kirim Berkas Pesan
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+        </div>
+    </main>
+    <footer class="footer-academic border-top text-center py-5">
+        <div class="container">
+            <p class="mb-2 tracking-wide small text-uppercase">&copy; 2026 SDN SUKOREJO. Dokumen Resmi Akademik.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
